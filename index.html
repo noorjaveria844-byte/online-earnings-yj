@@ -1,0 +1,120 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MIRACO - Gaming Rewards</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h2>MIRACO</h2>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#game">Play Game</a>
+        <a href="#dashboard">Dashboard</a>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    <h1>Welcome to MIRACO</h1>
+    <p>Play exciting games and collect reward points!</p>
+    <a href="#game" class="btn">Start Playing</a>
+</section>
+
+<section id="about">
+    <h2>About MIRACO</h2>
+    <p>
+        MIRACO is a gaming and rewards platform concept.
+        Enjoy interactive games and collect points through gameplay.
+        This demo is not a verified company or a guaranteed income service.
+    </p>
+</section>
+
+<section id="register">
+    <h2>Create Your Account</h2>
+    <input id="username" type="text" placeholder="Enter username">
+    <button onclick="registerUser()">Register</button>
+    <p id="registerMessage"></p>
+</section>
+
+<section id="dashboard">
+    <h2>Your Dashboard</h2>
+    <div class="cards">
+        <div class="card">
+            <h3>Total Points</h3>
+            <p id="totalPoints">0</p>
+        </div>
+        <div class="card">
+            <h3>Daily Points</h3>
+            <p id="dailyPoints">0 / 300</p>
+        </div>
+        <div class="card">
+            <h3>Games Played</h3>
+            <p id="gamesPlayed">0</p>
+        </div>
+    </div>
+    <p id="welcome"></p>
+</section>
+<section class="payment-section">
+    <h2>MIRACO Payment Information</h2>
+
+    <h3>JazzCash</h3>
+
+    <p>JazzCash Account Number:</p>
+
+    <h2>03711959881</h2>
+
+    <button onclick="copyNumber()">
+        Copy JazzCash Number
+    </button>
+
+    <p>
+        Please verify the company and payment terms
+        before making any deposit.
+    </p>
+</section>
+
+<script>
+function copyNumber() {
+    navigator.clipboard.writeText("03711959881");
+    alert("JazzCash number copied!");
+}
+</script>
+<section class="payment-proof">
+    <h2>Payment Receipt</h2>
+
+    <img
+        src="images/payment-proof.jpg"
+        alt="Genuine payment receipt"
+        width="300"
+    >
+</section>
+<section id="game">
+    <h2>Number Guessing Game</h2>
+    <p>Guess a number between 1 and 5.</p>
+    <input id="guess" type="number" min="1" max="5" placeholder="Enter number">
+    <button onclick="playGame()">Play Now</button>
+    <h3 id="gameMessage">Good luck!</h3>
+</section>
+
+<section id="rules">
+    <h2>Reward Rules</h2>
+    <p>Correct guess = 30 platform points.</p>
+    <p>Daily limit = 300 platform points.</p>
+    <p>Points are not cash and cannot currently be withdrawn.</p>
+    <p>3500 deposite is requird.</p>
+</section>
+
+<footer>
+    <h2>MIRACO</h2>
+    <p>Gaming and Rewards Platform</p>
+    <p>© 2026 MIRACO Demo</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
